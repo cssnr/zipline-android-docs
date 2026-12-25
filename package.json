@@ -16,7 +16,7 @@
     "vitepress": "^1.6.4"
   },
   "devDependencies": {
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "vitepress-chat": "^0.0.5"
   }
 }
