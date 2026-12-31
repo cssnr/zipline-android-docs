@@ -51,7 +51,7 @@ _Note: Google Play is in Closed Testing. To join please see [this discussion](ht
 
 ::: details More Info
 Google Play requires at minimum 12 active testers for 2 weeks. They also track tester usage via Google Play installs.
-Most of the testers did not install through [Google Play](https://play.google.com/store/apps/details?id=org.cssnr.zipline) and therefore could not be tracked by Google.
+Most of the testers did not install through [Google Play](https://github.com/cssnr/zipline-android/discussions/25) and therefore could not be tracked by Google.
 Because of this, Google rejected the Play Store application for not enough tester usage.
 :::
 
