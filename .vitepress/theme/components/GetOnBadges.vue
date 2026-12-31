@@ -26,7 +26,7 @@ const badges = [
   {
     title: 'Google Play',
     src: '/images/badges/google-play.png',
-    href: 'https://play.google.com/store/apps/details?id=org.cssnr.zipline',
+    href: 'https://github.com/cssnr/zipline-android/discussions/25',
   },
 ]
 
